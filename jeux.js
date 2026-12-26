@@ -560,4 +560,6 @@ function final(g,scores,label,again){
 
 /* lien direct vers un écran de réglages (#qd-setup…) */
 {const h=location.hash.slice(1);if(/^(qd|mc|mt|ec|bm)-setup$/.test(h)&&!document.body.dataset.guest)show(h)}
+/* boîte à outils partagée avec les jeux chargés après (ordre.js) */
+window.ZX_KIT={collect,buildInput,btn,row,bump,needPlayers,zxClear,scoreList};
 })();

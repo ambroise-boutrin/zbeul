@@ -1,5 +1,5 @@
-const VERSION="zbeul-v15";
-const CORE=["./","index.html","voice.js","jeux.js","lib/supabase.js","lib/qrcode.js","manifest.webmanifest",
+const VERSION="zbeul-v16";
+const CORE=["./","index.html","voice.js","jeux.js","ordre.js","lib/supabase.js","lib/qrcode.js","manifest.webmanifest",
  "fonts/dela.woff2","fonts/archivo.woff2","fonts/specialelite.woff2","fonts/cinzel.woff2","fonts/bungee.woff2","fonts/righteous.woff2","fonts/alfaslab.woff2",
  "icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","icons/apple-touch-icon.png","icons/favicon-32.png","icons/logo-256.png","lib/jsqr.js"];
 /* Le Plateau : ses fichiers ; voice.js (1,9 Mo) se met en cache seulement quand on joue au Loup-garou */
